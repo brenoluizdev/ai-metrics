@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T15:04:19.753Z",
+  "generatedAt": "2026-12-18T15:00:28.959Z",
   "synthetic": false,
   "period": {
     "from": "2026-10-05",
-    "to": "2026-12-17"
+    "to": "2026-12-18"
   },
   "totals": {
-    "projects": 42,
-    "sessions": 216,
-    "userMessages": 4400,
-    "assistantMessages": 70701,
-    "activeDays": 68,
+    "projects": 46,
+    "sessions": 217,
+    "userMessages": 4493,
+    "assistantMessages": 73281,
+    "activeDays": 69,
     "tokens": {
-      "input": 151277406,
-      "output": 56980208,
-      "cacheRead": 12700793032,
-      "cacheWrite": 359138882,
-      "total": 13268189528
+      "input": 154372653,
+      "output": 58640907,
+      "cacheRead": 12994625215,
+      "cacheWrite": 366900443,
+      "total": 13574539218
     }
   },
   "tools": [
@@ -28,18 +28,18 @@
         "messages": true,
         "tokens": true
       },
-      "sessions": 110,
-      "userMessages": 4331,
-      "assistantMessages": 67669,
+      "sessions": 111,
+      "userMessages": 4424,
+      "assistantMessages": 69122,
       "tokens": {
-        "input": 127544,
-        "output": 57149412,
-        "cacheRead": 12691031443,
-        "cacheWrite": 362558612,
-        "total": 13110867011
+        "input": 131594,
+        "output": 58834016,
+        "cacheRead": 12987778836,
+        "cacheWrite": 370472255,
+        "total": 13417216701
       },
       "firstActivity": "2026-10-05",
-      "lastActivity": "2026-12-17"
+      "lastActivity": "2026-12-18"
     },
     {
       "id": "chatgpt",
@@ -210,6 +210,37 @@
     {
       "name": "projeto-privado-5",
       "public": false,
+      "sessions": 4,
+      "userMessages": 168,
+      "assistantMessages": 800,
+      "tokens": {
+        "input": 1928,
+        "output": 800639,
+        "cacheRead": 103257637,
+        "cacheWrite": 3270594,
+        "total": 107330798
+      },
+      "firstActivity": "2026-11-27",
+      "lastActivity": "2026-12-18",
+      "tools": [
+        {
+          "id": "claude-code",
+          "sessions": 4,
+          "userMessages": 168,
+          "assistantMessages": 800,
+          "tokens": {
+            "input": 1928,
+            "output": 800639,
+            "cacheRead": 103257637,
+            "cacheWrite": 3270594,
+            "total": 107330798
+          }
+        }
+      ]
+    },
+    {
+      "name": "projeto-privado-6",
+      "public": false,
       "sessions": 1,
       "userMessages": 131,
       "assistantMessages": 1185,
@@ -234,37 +265,6 @@
             "cacheRead": 298369948,
             "cacheWrite": 7793204,
             "total": 307751522
-          }
-        }
-      ]
-    },
-    {
-      "name": "projeto-privado-6",
-      "public": false,
-      "sessions": 4,
-      "userMessages": 75,
-      "assistantMessages": 515,
-      "tokens": {
-        "input": 1210,
-        "output": 585209,
-        "cacheRead": 58533876,
-        "cacheWrite": 2068049,
-        "total": 61188344
-      },
-      "firstActivity": "2026-11-27",
-      "lastActivity": "2026-12-17",
-      "tools": [
-        {
-          "id": "claude-code",
-          "sessions": 4,
-          "userMessages": 75,
-          "assistantMessages": 515,
-          "tokens": {
-            "input": 1210,
-            "output": 585209,
-            "cacheRead": 58533876,
-            "cacheWrite": 2068049,
-            "total": 61188344
           }
         }
       ]
@@ -956,6 +956,37 @@
       "public": false,
       "sessions": 1,
       "userMessages": 0,
+      "assistantMessages": 1750,
+      "tokens": {
+        "input": 3608,
+        "output": 1369016,
+        "cacheRead": 185156285,
+        "cacheWrite": 5646181,
+        "total": 192175090
+      },
+      "firstActivity": "2026-12-16",
+      "lastActivity": "2026-12-18",
+      "tools": [
+        {
+          "id": "claude-code",
+          "sessions": 1,
+          "userMessages": 0,
+          "assistantMessages": 1750,
+          "tokens": {
+            "input": 3608,
+            "output": 1369016,
+            "cacheRead": 185156285,
+            "cacheWrite": 5646181,
+            "total": 192175090
+          }
+        }
+      ]
+    },
+    {
+      "name": "projeto-privado-29",
+      "public": false,
+      "sessions": 1,
+      "userMessages": 0,
       "assistantMessages": 984,
       "tokens": {
         "input": 2087,
@@ -983,38 +1014,38 @@
       ]
     },
     {
-      "name": "projeto-privado-29",
+      "name": "projeto-privado-30",
       "public": false,
       "sessions": 1,
       "userMessages": 0,
-      "assistantMessages": 357,
+      "assistantMessages": 326,
       "tokens": {
-        "input": 740,
-        "output": 428420,
-        "cacheRead": 35487824,
-        "cacheWrite": 1569907,
-        "total": 37486891
+        "input": 664,
+        "output": 238416,
+        "cacheRead": 44518424,
+        "cacheWrite": 1137481,
+        "total": 45894985
       },
-      "firstActivity": "2026-12-16",
-      "lastActivity": "2026-12-17",
+      "firstActivity": "2026-12-17",
+      "lastActivity": "2026-12-18",
       "tools": [
         {
           "id": "claude-code",
           "sessions": 1,
           "userMessages": 0,
-          "assistantMessages": 357,
+          "assistantMessages": 326,
           "tokens": {
-            "input": 740,
-            "output": 428420,
-            "cacheRead": 35487824,
-            "cacheWrite": 1569907,
-            "total": 37486891
+            "input": 664,
+            "output": 238416,
+            "cacheRead": 44518424,
+            "cacheWrite": 1137481,
+            "total": 45894985
           }
         }
       ]
     },
     {
-      "name": "projeto-privado-30",
+      "name": "projeto-privado-31",
       "public": false,
       "sessions": 1,
       "userMessages": 0,
@@ -1045,7 +1076,7 @@
       ]
     },
     {
-      "name": "projeto-privado-31",
+      "name": "projeto-privado-32",
       "public": false,
       "sessions": 1,
       "userMessages": 0,
@@ -1076,7 +1107,100 @@
       ]
     },
     {
-      "name": "projeto-privado-32",
+      "name": "projeto-privado-33",
+      "public": false,
+      "sessions": 1,
+      "userMessages": 0,
+      "assistantMessages": 356,
+      "tokens": {
+        "input": 738,
+        "output": 463160,
+        "cacheRead": 31649695,
+        "cacheWrite": 1254561,
+        "total": 33368154
+      },
+      "firstActivity": "2026-12-16",
+      "lastActivity": "2026-12-17",
+      "tools": [
+        {
+          "id": "claude-code",
+          "sessions": 1,
+          "userMessages": 0,
+          "assistantMessages": 356,
+          "tokens": {
+            "input": 738,
+            "output": 463160,
+            "cacheRead": 31649695,
+            "cacheWrite": 1254561,
+            "total": 33368154
+          }
+        }
+      ]
+    },
+    {
+      "name": "projeto-privado-34",
+      "public": false,
+      "sessions": 1,
+      "userMessages": 0,
+      "assistantMessages": 148,
+      "tokens": {
+        "input": 302,
+        "output": 70833,
+        "cacheRead": 16211569,
+        "cacheWrite": 268082,
+        "total": 16550786
+      },
+      "firstActivity": "2026-12-18",
+      "lastActivity": "2026-12-18",
+      "tools": [
+        {
+          "id": "claude-code",
+          "sessions": 1,
+          "userMessages": 0,
+          "assistantMessages": 148,
+          "tokens": {
+            "input": 302,
+            "output": 70833,
+            "cacheRead": 16211569,
+            "cacheWrite": 268082,
+            "total": 16550786
+          }
+        }
+      ]
+    },
+    {
+      "name": "projeto-privado-35",
+      "public": false,
+      "sessions": 1,
+      "userMessages": 0,
+      "assistantMessages": 125,
+      "tokens": {
+        "input": 252,
+        "output": 78783,
+        "cacheRead": 13701990,
+        "cacheWrite": 249058,
+        "total": 14030083
+      },
+      "firstActivity": "2026-12-18",
+      "lastActivity": "2026-12-18",
+      "tools": [
+        {
+          "id": "claude-code",
+          "sessions": 1,
+          "userMessages": 0,
+          "assistantMessages": 125,
+          "tokens": {
+            "input": 252,
+            "output": 78783,
+            "cacheRead": 13701990,
+            "cacheWrite": 249058,
+            "total": 14030083
+          }
+        }
+      ]
+    },
+    {
+      "name": "projeto-privado-36",
       "public": false,
       "sessions": 1,
       "userMessages": 0,
@@ -1107,7 +1231,7 @@
       ]
     },
     {
-      "name": "projeto-privado-33",
+      "name": "projeto-privado-37",
       "public": false,
       "sessions": 1,
       "userMessages": 0,
@@ -1138,38 +1262,38 @@
       ]
     },
     {
-      "name": "projeto-privado-34",
+      "name": "projeto-privado-38",
       "public": false,
       "sessions": 1,
       "userMessages": 0,
-      "assistantMessages": 117,
+      "assistantMessages": 64,
       "tokens": {
-        "input": 248,
-        "output": 279583,
-        "cacheRead": 10700102,
-        "cacheWrite": 684281,
-        "total": 11664214
+        "input": 130,
+        "output": 42045,
+        "cacheRead": 7161255,
+        "cacheWrite": 135813,
+        "total": 7339243
       },
-      "firstActivity": "2026-12-16",
-      "lastActivity": "2026-12-16",
+      "firstActivity": "2026-12-18",
+      "lastActivity": "2026-12-18",
       "tools": [
         {
           "id": "claude-code",
           "sessions": 1,
           "userMessages": 0,
-          "assistantMessages": 117,
+          "assistantMessages": 64,
           "tokens": {
-            "input": 248,
-            "output": 279583,
-            "cacheRead": 10700102,
-            "cacheWrite": 684281,
-            "total": 11664214
+            "input": 130,
+            "output": 42045,
+            "cacheRead": 7161255,
+            "cacheWrite": 135813,
+            "total": 7339243
           }
         }
       ]
     },
     {
-      "name": "projeto-privado-35",
+      "name": "projeto-privado-39",
       "public": false,
       "sessions": 1,
       "userMessages": 0,
@@ -1200,7 +1324,7 @@
       ]
     },
     {
-      "name": "projeto-privado-36",
+      "name": "projeto-privado-40",
       "public": false,
       "sessions": 1,
       "userMessages": 0,
@@ -1231,7 +1355,7 @@
       ]
     },
     {
-      "name": "projeto-privado-37",
+      "name": "projeto-privado-41",
       "public": false,
       "sessions": 1,
       "userMessages": 0,
@@ -1262,7 +1386,7 @@
       ]
     },
     {
-      "name": "projeto-privado-38",
+      "name": "projeto-privado-42",
       "public": false,
       "sessions": 1,
       "userMessages": 0,
@@ -1293,7 +1417,7 @@
       ]
     },
     {
-      "name": "projeto-privado-39",
+      "name": "projeto-privado-43",
       "public": false,
       "sessions": 1,
       "userMessages": 0,
@@ -1324,7 +1448,7 @@
       ]
     },
     {
-      "name": "projeto-privado-40",
+      "name": "projeto-privado-44",
       "public": false,
       "sessions": 1,
       "userMessages": 0,
@@ -1355,7 +1479,7 @@
       ]
     },
     {
-      "name": "projeto-privado-41",
+      "name": "projeto-privado-45",
       "public": false,
       "sessions": 1,
       "userMessages": 0,
@@ -2481,14 +2605,28 @@
       {
         "date": "2026-12-17",
         "sessions": 1,
-        "userMessages": 19,
-        "assistantMessages": 218,
-        "tokens": 20037218,
+        "userMessages": 67,
+        "assistantMessages": 1315,
+        "tokens": 136213379,
         "byTool": {
           "claude-code": {
             "sessions": 1,
-            "userMessages": 19,
-            "tokens": 20037218
+            "userMessages": 67,
+            "tokens": 136213379
+          }
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "sessions": 1,
+        "userMessages": 45,
+        "assistantMessages": 1483,
+        "tokens": 190173529,
+        "byTool": {
+          "claude-code": {
+            "sessions": 1,
+            "userMessages": 45,
+            "tokens": 190173529
           }
         }
       }
